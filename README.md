@@ -1,7 +1,7 @@
 # DEHERZ
 
-DEHERZ исправляет строй аудиоматериала до A = 440 Hz. Плагин меняет высоту тона, сохраняя темп. Исходную частоту A можно ввести вручную или определить автоматически по устойчивым тональным фрагментам (до 30 секунд).
+DEHERZ corrects the tuning of audio material to A = 440 Hz. The plugin changes pitch while preserving tempo. The original A frequency can be entered manually or detected automatically from stable tonal fragments (up to 30 seconds).
 
-Форматы: Windows — VST3; macOS — VST3 и AU; Linux — VST3 и LV2. Standalone не собирается.
+Formats: Windows — VST3; macOS — VST3 and AU; Linux — VST3 and LV2. Standalone is not built.
 
-Плагин применяет коэффициент `440 / исходная частота A`. Сборка выполняется через CMake и нативный toolchain целевой ОС. Краткая инструкция: [docs/QuickStart.txt](docs/QuickStart.txt). Исходный код распространяется по AGPLv3; уведомления: [docs/ThirdPartyNotices.txt](docs/ThirdPartyNotices.txt).
+The plugin applies the ratio `440 / original A frequency`. The build is performed via CMake and the native toolchain of the target OS. Quick guide: [docs/QuickStart.txt](docs/QuickStart.txt). The source code is distributed under AGPLv3; notices: [docs/ThirdPartyNotices.txt](docs/ThirdPartyNotices.txt).
