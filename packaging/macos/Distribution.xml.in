@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+  <title>DEHERZ @VERSION@</title>
+  <options customize="always" require-scripts="false" hostArchitectures="x86_64,arm64"/>
+  <choices-outline>
+    <line choice="vst3"/>
+    <line choice="au"/>
+    <line choice="docs"/>
+  </choices-outline>
+  <choice id="vst3" title="VST3" description="Install the DEHERZ VST3 plug-in." start_selected="true">
+    <pkg-ref id="audio.fork.deherz.vst3"/>
+  </choice>
+  <choice id="au" title="Audio Unit" description="Install the DEHERZ Audio Unit plug-in." start_selected="true">
+    <pkg-ref id="audio.fork.deherz.au"/>
+  </choice>
+  <choice id="docs" title="Documentation and license notices" description="Install the quick-start file, licenses and third-party inventory." start_selected="true">
+    <pkg-ref id="audio.fork.deherz.docs"/>
+  </choice>
+  <pkg-ref id="audio.fork.deherz.vst3" version="@VERSION@" onConclusion="none">DEHERZ-VST3.pkg</pkg-ref>
+  <pkg-ref id="audio.fork.deherz.au" version="@VERSION@" onConclusion="none">DEHERZ-AU.pkg</pkg-ref>
+  <pkg-ref id="audio.fork.deherz.docs" version="@VERSION@" onConclusion="none">DEHERZ-Docs.pkg</pkg-ref>
+</installer-gui-script>

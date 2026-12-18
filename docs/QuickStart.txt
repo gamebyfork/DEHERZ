@@ -1,0 +1,15 @@
+DEHERZ 1.1.0
+
+DEHERZ shifts pitch by 440 / Source A Reference and preserves playback tempo. Autodetect estimates the source reference from stable tonal content for up to 30 seconds.
+
+Use
+1. Insert DEHERZ before a pitch or key detector.
+2. Set Source A Reference manually, or run Autodetect while tonal audio plays.
+3. Keep the detected or entered value selected while recording against the corrected track.
+
+Standard plug-in folders
+Windows: Common Files/VST3
+macOS: ~/Library/Audio/Plug-Ins/VST3 and ~/Library/Audio/Plug-Ins/Components
+Linux: ~/.vst3 and ~/.lv2
+
+Custom folders are supported by the interactive installers. Hosts must be configured to scan custom folders.

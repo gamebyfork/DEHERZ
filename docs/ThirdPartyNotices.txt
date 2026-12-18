@@ -1,0 +1,15 @@
+DEHERZ Copyright (C) 2026 gamebyfork.
+DEHERZ source and binaries are licensed under GNU AGPLv3. The full license is in LICENSE; the installer copy is LICENSE-AGPLv3.txt.
+
+JUCE 9.0.7
+The JUCE modules are used under AGPLv3. The JUCE software bill of materials, including bundled components and their license identifiers, is in JUCE.spdx.json.
+
+Signalsmith Stretch and Signalsmith Linear
+MIT license texts and copyright notices are in the licenses folder.
+
+Steinberg VST3 SDK
+MIT license text and copyright notice are in the licenses folder.
+
+Noto Sans
+Copyright 2022 The Noto Project Authors.
+The SIL Open Font License 1.1 is in Assets/OFL.txt; the installer copy is OFL.txt.

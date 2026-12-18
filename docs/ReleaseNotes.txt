@@ -1,0 +1,10 @@
+DEHERZ 1.1.0
+
+Corrects a track's tuning reference to A = 440 Hz with pitch shifting that preserves tempo. Source reference can be entered manually or estimated from stable tonal content.
+
+Installers
+Windows: DEHERZ-1.1.0-Windows-Setup.exe installs the VST3 format and lets you choose its folder.
+macOS: DEHERZ-1.1.0-macOS-Installer.pkg offers VST3 and Audio Unit choices in standard system folders. The DMG installer lets you select formats and custom folders.
+Linux: DEHERZ-1.1.0-Linux-Installer.run offers VST3 and LV2 choices and custom folders. DEB and RPM packages are provided separately for each format and install to standard system folders.
+
+Manual archives contain plug-in bundles, the quick-start file and license notices. DEHERZ is distributed under AGPLv3.
