@@ -1,6 +1,5 @@
 #pragma once
 
-#include <JuceHeader.h>
 #include "PluginProcessor.h"
 
 class DeherzLookAndFeel final : public juce::LookAndFeel_V4

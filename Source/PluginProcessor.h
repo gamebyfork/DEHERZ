@@ -1,5 +1,11 @@
 #pragma once
 
+#if defined(__APPLE__)
+// Signalsmith's Accelerate backend includes vecLib, whose global Point types
+// conflict with JUCE's Point when JUCE's generated header adds using namespace juce.
+#include <vecLib/vecLib.h>
+#endif
+
 #include <JuceHeader.h>
 #include <signalsmith-stretch/signalsmith-stretch.h>
 
